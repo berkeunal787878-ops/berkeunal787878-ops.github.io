@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yakala · Gizlilik politikası ve hesap silme</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Fira+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F6F3EC,#0A0F1E);--ink:light-dark(#141A2E,#ECE6D8);--soft:light-dark(#5A6178,#9AA3BD);--gold:light-dark(#9A6E1C,#D9A649);--eter:light-dark(#127B78,#62E3E0);--card:light-dark(#fff,#121A30);--line:light-dark(#E4DDCD,#232E4D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;line-height:1.1;margin:0;color:var(--gold)}
+h2{font-size:26px;margin:44px 0 12px}
+a{color:var(--eter)}
+main{max-width:760px;margin:0 auto;padding:0 20px 64px}
+.scroll{overflow-x:auto}html{scroll-padding-top:24px}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:start;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}th{font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;font-weight:700}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<style>
+header{background:#0A0F1E;color:#ECE6D8;padding:48px 20px 40px;border-bottom:2px solid #D9A649}
+header .in{max-width:760px;margin:0 auto;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+header h1{font-size:clamp(30px,6.5vw,46px);color:#D9A649}
+header p{margin:8px 0 0;color:#9AA3BD}
+nav{display:flex;flex-wrap:wrap;gap:10px;max-width:760px;margin:20px auto 0;padding:0 20px}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.ozet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:28px}
+.ozet ul{margin:8px 0 0;padding-inline-start:20px}
+</style>
+<header><div class="in">
+<svg width="72" height="72" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="none" stroke="#D9A649" stroke-width="5"/><circle cx="50" cy="50" r="30" fill="none" stroke="#62E3E0" stroke-width="2" opacity=".7"/><path d="M50 14 58 50 50 86 42 50z" fill="#D9A649"/><circle cx="50" cy="50" r="6" fill="#0A0F1E" stroke="#62E3E0" stroke-width="3"/></svg>
+<div><h1>Yakala<br>Gizlilik politikası</h1><p>Son güncelleme: 14 Aralık 2026</p></div>
+</div></header>
+<nav aria-label="Bölümler"><a href="#konum">Konum</a><a href="#veriler">Toplanan veriler</a><a href="#paylasim">Paylaşım</a><a href="#haklar">Haklarınız</a><a href="#hesap-silme">Hesap silme</a><a href="#english">English</a></nav>
+<main>
+<div class="ozet">
+<strong>Kısaca</strong>
+<ul>
+<li>Konumunu yalnızca uygulama açıkken, haritayı göstermek ve bir yeri gerçekten ziyaret ettiğini doğrulamak için kullanırız. Arka planda konum takibi yapılmaz.</li>
+<li>Verilerini satmıyoruz ve reklam için kullanmıyoruz.</li>
+<li>Hesabını uygulamanın içinden, tek adımda ve kalıcı olarak silebilirsin.</li>
+</ul>
+</div>
+
+<h2>Biz kimiz?</h2>
+<p>Yakala, bireysel geliştirici Berke tarafından geliştirilen bir yer keşfetme oyunudur. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında veri sorumlusu Berke'dir. Her türlü soru ve talep için: <a href="mailto:berkeunal787878@gmail.com">berkeunal787878@gmail.com</a> (berkeunal787878@gmail.com).</p>
+
+<h2 id="konum">Konumunu nasıl kullanıyoruz?</h2>
+<p>Yakala'da bir yeri "yakalamak" için oraya gerçekten gitmen gerekir. Bu yüzden:</p>
+<ul>
+<li>Konumun yalnızca <strong>uygulama ekranda açıkken</strong> kullanılır. Haritada yerini ve yakındaki yerleri göstermek için kullanılır.</li>
+<li>Bir yeri yakaladığında, o yerin yakınında olduğun sunucuda kontrol edilir. Hile önlemi olarak yalnızca <strong>son yakalama noktan ve zamanı</strong> saklanır. Her yeni yakalamada üzerine yazılır. Bu bilgi diğer kullanıcılara gösterilmez.</li>
+<li>Konum geçmişin tutulmaz, arka planda konum alınmaz.</li>
+</ul>
+<p>Konum iznini istediğin zaman iPhone Ayarları → Yakala'dan kapatabilirsin. Bu durumda haritayı gezebilirsin ama yer yakalayamazsın.</p>
+
+<h2 id="veriler">Başka hangi verileri topluyoruz?</h2>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Veri</th><th>Ne için</th></tr></thead>
+<tbody>
+<tr><td>E-posta adresi ve şifre</td><td>Hesap açmak ve giriş yapmak. Şifren şifrelenmiş olarak saklanır.</td></tr>
+<tr><td>Profil: kullanıcı adı, ad, şehir, hakkında yazısı, profil fotoğrafı</td><td>Profilini diğer kâşiflere göstermek. Kullanıcı adı dışındaki alanlar isteğe bağlıdır.</td></tr>
+<tr><td>Yakalama fotoğrafları, yıldız puanların ve yorumların</td><td>Yakaladığın yerleri kaydetmek ve akışta paylaşmak.</td></tr>
+<tr><td>Cevaplar, beğeniler, takipler, listeler, düellolar, görev ve puan kayıtları</td><td>Oyunun ve sosyal özelliklerin çalışması.</td></tr>
+<tr><td>Senato önerileri: yer adı, açıklama, fotoğraf ve önerdiğin noktanın konumu</td><td>Topluluğun yeni yerleri oylaması. Öneriler diğer kullanıcılara görünür.</td></tr>
+<tr><td>Şikâyetler ve engellemeler</td><td>Topluluğu güvenli tutmak; kurallara aykırı içerik ve kişileri incelemek.</td></tr>
+</tbody></table></div>
+<p>Kamerana ve galerine yalnızca sen fotoğraf çektiğinde ya da seçtiğinde erişilir. Rehberine ya da diğer uygulamalarına erişmiyoruz.</p>
+
+<h2>Diğer kullanıcılar neyi görür?</h2>
+<p>Kullanıcı adın, profilin, yakalamaların, fotoğrafların, yorumların, cevapların, listelerin ve puanların diğer kullanıcılara görünür. E-posta adresin ve son yakalama konumun gösterilmez. Engellediğin kişiler senin içeriklerini, sen de onlarınkini görmezsin.</p>
+
+<h2 id="paylasim">Verileri kimlerle paylaşıyoruz?</h2>
+<p>Verilerini satmıyoruz ve uygulamada reklam yok. Uygulamanın çalışması için şu hizmet sağlayıcıları kullanılır:</p>
+<ul>
+<li><strong>Supabase:</strong> Hesaplar, veritabanı, fotoğraf depolama ve hesap e-postaları. Sunucular AB'de, Almanya'da bulunur.</li>
+<li><strong>Apple Haritalar:</strong> Harita görüntüsünü göstermek için.</li>
+<li><strong>Wikimedia Commons:</strong> Yer sayfalarındaki özgür lisanslı fotoğraflar buradan gösterilir. Fotoğrafı yükleyen kişi ve lisans her fotoğrafın altında yazar.</li>
+</ul>
+<p>Bu hizmetlerin bir kısmının sunucuları yurt dışındadır. Uygulamayı kullanarak verilerinin bu amaçlarla yurt dışına aktarılmasını kabul etmiş olursun. Yasal bir zorunluluk olursa, veriler yetkili kurumlarla paylaşılabilir.</p>
+
+<h2>Ne kadar süre saklıyoruz?</h2>
+<p>Verilerin, hesabın açık olduğu sürece saklanır. Hesabını sildiğinde profilin, yakalamaların, fotoğrafların ve hesabına bağlı tüm kayıtlar kalıcı olarak silinir.</p>
+
+<h2>Güvenlik</h2>
+<p>Veriler şifreli bağlantı üzerinden aktarılır. Veritabanı erişimi, her kullanıcının yalnızca kendi verisini değiştirebileceği kurallarla korunur.</p>
+
+<h2 id="haklar">Haklarınız</h2>
+<p>KVKK'nın 11. maddesi kapsamında verilerinin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini ya da silinmesini isteme, aktarıldığı tarafları öğrenme ve itiraz etme hakların vardır. Taleplerini <a href="mailto:berkeunal787878@gmail.com">berkeunal787878@gmail.com</a> adresine yazabilirsin. En geç 30 gün içinde cevap verilir.</p>
+
+<h2>Yaş sınırı</h2>
+<p>Yakala 16 yaşından küçükler için değildir. 16 yaşından küçük birine ait bir hesap fark edersek o hesabı sileriz.</p>
+
+<h2 id="hesap-silme">Hesabını nasıl silersin?</h2>
+<p><strong>Uygulamanın içinden (önerilen):</strong></p>
+<ol>
+<li>Uygulamayı aç ve <strong>Profil</strong> sekmesine gir.</li>
+<li>Sayfanın altındaki <strong>Hesabımı sil</strong> düğmesine dokun.</li>
+<li>"Kalıcı olarak sil" ile onayla. Hesabın ve fotoğrafların hemen silinir.</li>
+</ol>
+<p><strong>Uygulamaya erişemiyorsan:</strong> Kayıtlı e-posta adresinden <a href="mailto:berkeunal787878@gmail.com?subject=Yakala%20hesap%20silme%20talebi">berkeunal787878@gmail.com</a> adresine "Yakala hesap silme talebi" konulu bir e-posta gönder. Hesabın 7 gün içinde silinir.</p>
+<p><strong>Silinenler:</strong> hesabın, profilin, profil fotoğrafın, yakalama fotoğrafların, yorumların, cevapların, beğenilerin, listelerin, takiplerin, düellolar ve puanların, Senato önerilerin ve oyların, engelleme listen ve son yakalama konumun.</p>
+<p>Senato'da kabul edilip haritaya eklenmiş yerler ortak kataloğun parçası olarak kalır, ancak artık seninle ilişkilendirilmez.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politika güncellenirse, sayfanın üstündeki tarih değişir. Önemli değişiklikleri uygulama içinden duyururuz.</p>
+
+<h2 id="english">In English</h2>
+<p>Yakala is a place-discovery game developed by an individual developer, Berke (contact: berkeunal787878@gmail.com). Location is used only while the app is open, to show the map and to verify that you are near a place when you "catch" it; only your last catch point and time are stored, as an anti-cheat measure, and they are overwritten on each catch. There is no background location tracking. We store your email, profile, catch photos, ratings, reviews, replies, likes, follows, lists, duels, community place suggestions (with their location), reports and blocks. No ads, no data sales. Service providers: Supabase (database, storage and account emails, EU/Germany), Apple Maps (map display), Wikimedia Commons (place photos). <strong>Account deletion:</strong> in the app, go to Profile → "Hesabımı sil" (Delete my account) and confirm. Your account, photos and all related data are deleted immediately. If you cannot access the app, email us from your registered address and we will delete it within 7 days.</p>
+</main>
+</body>
+</html>
